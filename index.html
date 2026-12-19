@@ -453,7 +453,7 @@
                 <p class="text-gray-600 mb-6">Creatives for Meta campaigns (Facebook & Instagram) focused on engagement and conversion.</p>
                 <div class="relative">
                     <div id="carousel-facebook-ads" class="carousel-container flex overflow-x-auto space-x-6 pb-4">
-                        <!-- Items del carrusel --><div class="carousel-item flex-shrink-0 w-72 md:w-80 bg-gray-100 rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+                        <!-- Items del carrusel --><div class="carousel-item flex-shrink-0 w-72 md:w-80 aspect-[3/4] bg-gray-100 rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:-translate-y-1">
                             <img src="MEDIA/fad1.png" alt="Facebook Ad Design 1" class="w-full h-full object-cover modal-trigger">
                         </div>
                         <div class="carousel-item flex-shrink-0 w-72 md:w-80 bg-gray-100 rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:-translate-y-1">
@@ -484,10 +484,10 @@
                 <div class="relative">
                     <div id="carousel-figma" class="carousel-container flex overflow-x-auto space-x-6 pb-4">
                         <!-- Items del carrusel --><div class="carousel-item flex-shrink-0 w-72 md:w-80 bg-gray-100 rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:-translate-y-1">
-                            <iframe class="w-full h-full" src="https://embed.figma.com/proto/FUQScBQDlHavGyBDymr19p/Landing-prototypes?node-id=83-9579&scaling=min-zoom&content-scaling=fixed&page-id=44%3A2119&starting-point-node-id=83%3A9579&embed-host=share"  allowfullscreen></iframe>
+                            <button type="button" class="figma-facade w-full h-full min-h-[320px] flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-indigo-50 to-slate-100 text-indigo-700 font-semibold p-6 text-center" data-figma-src="https://embed.figma.com/proto/FUQScBQDlHavGyBDymr19p/Landing-prototypes?node-id=83-9579&scaling=min-zoom&content-scaling=fixed&page-id=44%3A2119&starting-point-node-id=83%3A9579&embed-host=share"><span class="text-4xl">&#9654;</span><span>Load prototype</span><span class="text-sm font-normal text-gray-500">Landing prototype (mobile)</span></button>
                         </div>
                         <div class="carousel-item flex-shrink-0 w-full md:w-2/3 bg-gray-100 rounded-lg shadow-lg overflow-hidden aspect-video transition-transform duration-300 hover:-translate-y-1">
-                            <iframe class="w-full h-full" src="https://embed.figma.com/proto/FUQScBQDlHavGyBDymr19p/Landing-prototypes?node-id=76-4560&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=76%3A4560&embed-host=share"  allowfullscreen></iframe>
+                            <button type="button" class="figma-facade w-full h-full min-h-[320px] flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-indigo-50 to-slate-100 text-indigo-700 font-semibold p-6 text-center" data-figma-src="https://embed.figma.com/proto/FUQScBQDlHavGyBDymr19p/Landing-prototypes?node-id=76-4560&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=76%3A4560&embed-host=share"><span class="text-4xl">&#9654;</span><span>Load prototype</span><span class="text-sm font-normal text-gray-500">Landing prototype (desktop)</span></button>
                         </div>
                     </div>
                     <!-- Controles del Carrusel --><button id="figma-prev" class="absolute top-1/2 left-0 -translate-y-1/2 bg-white/70 p-2 rounded-full shadow-md hover:bg-white transition-all text-gray-800 disabled:opacity-50 disabled:cursor-not-allowed ml-2">
@@ -931,6 +931,20 @@ Let's connect and create something impactful.
                 }
             });
         }
+    </script>
+
+    <script>
+        // ==== Prototipos de Figma: cargar solo al hacer clic (la pagina no se frena) ====
+        document.querySelectorAll('.figma-facade').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const iframe = document.createElement('iframe');
+                iframe.className = 'w-full h-full min-h-[320px]';
+                iframe.src = btn.dataset.figmaSrc;
+                iframe.allowFullscreen = true;
+                iframe.loading = 'lazy';
+                btn.replaceWith(iframe);
+            });
+        });
     </script>
 </body>
 </html>
