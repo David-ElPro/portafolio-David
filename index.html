@@ -225,7 +225,7 @@
                 </div>
             </div>
             <!-- Columna de Imagen --><div class="md:w-1/2 flex justify-center">
-                <img src="MEDIA/yo.png" 
+                <img id="profile-photo" src="MEDIA/yo.png" style="cursor:pointer" 
                      alt="[David Jesús Guerrero Profile Photo]"
                      class="w-64 h-64 md:w-96 md:h-96 rounded-full object-cover shadow-2xl border-8 border-white">
             </div>
@@ -448,7 +448,7 @@
             <!-- Carrusel: Facebook Ads --><div class="mb-20 fade-in-up">
                 <h3 class="text-2xl font-bold text-gray-900 mb-2 flex items-center">
                     Advertising Design: Facebook Ads
-                    <i class="fab fa-meta text-blue-600 ml-2"></i>
+                    <svg class="inline-block h-5 w-5 ml-2 align-[-3px]" viewBox="0 0 24 24" fill="#2563eb" aria-hidden="true"><path d="M12 5.5c-1.9 0-3.4 2.9-4.6 5.9-.5 1.3-1.1 2.6-1.9 2.6C4.2 14 3.5 12.3 3.5 10.5 3.5 7.7 5.5 5.5 7.8 5.5c2.6 0 4 2.6 5.2 5.3.5 1.2 1 2.2 1.7 2.2.8 0 1.5-1.5 2-3.1.7-2.4 1.9-4.4 3.9-4.4 1.9 0 3.4 2.2 3.4 5 0 3.4-2.3 6-5.3 6-2.8 0-4.3-2.6-5.5-5.3-.5-1.1-1-2.1-1.6-2.1-.7 0-1.3 1.4-1.8 2.9-.7 2.3-1.8 4.5-3.8 4.5-2 0-3.5-2.2-3.5-5 0-3.4 2.3-6 5.3-6 1.3 0 2.3.6 3.2 1.5V5.5z" transform="scale(0.95)"/></svg>
                 </h3>
                 <p class="text-gray-600 mb-6">Creatives for Meta campaigns (Facebook & Instagram) focused on engagement and conversion.</p>
                 <div class="relative">
@@ -478,7 +478,7 @@
             <!-- Sección: UX/UI y Prototipado (Figma) --><div class="mb-20 fade-in-up">
                 <h3 class="text-2xl font-bold text-gray-900 mb-2 flex items-center">
                     UX/UI and Prototyping in Figma
-                    <i class="fab fa-figma text-pink-500 ml-2"></i>
+                    <svg class="inline-block h-5 w-5 ml-2 align-[-3px]" viewBox="0 0 24 24" aria-hidden="true"><path fill="#0acf83" d="M8.5 24c2.5 0 4.5-2 4.5-4.5V15H8.5A4.5 4.5 0 0 0 4 19.5 4.5 4.5 0 0 0 8.5 24z"/><path fill="#a259ff" d="M4 12a4.5 4.5 0 0 1 4.5-4.5H13V12a4.5 4.5 0 0 1-4.5 4.5A4.5 4.5 0 0 1 4 12z"/><path fill="#f24e1e" d="M4 4.5A4.5 4.5 0 0 1 8.5 0H13v9H8.5A4.5 4.5 0 0 1 4 4.5z"/><path fill="#ff7262" d="M13 0h2.5A4.5 4.5 0 0 1 20 4.5 4.5 4.5 0 0 1 15.5 9H13V0z"/><path fill="#1abcfe" d="M20 12a4.5 4.5 0 0 1-4.5 4.5A4.5 4.5 0 0 1 11 12a4.5 4.5 0 0 1 4.5-4.5A4.5 4.5 0 0 1 20 12z"/></svg>
                 </h3>
                 <p class="text-gray-600 mb-6">Interface design for landing pages and mobile apps, focused on user experience.</p>
                 <div class="relative">
@@ -680,7 +680,7 @@
                 <!-- Mercancía (Playeras) --><div class="fade-in-up">
                     <h3 class="text-2xl font-bold text-gray-900 mb-2 flex items-center">
                         Merchandise Design
-                        <i class="fas fa-shirt text-teal-500 ml-2"></i>
+                        <svg class="inline-block h-5 w-5 ml-2 align-[-3px]" viewBox="0 0 24 24" fill="#0d9488" aria-hidden="true"><path d="M21.6 5.3 16.9 2.6a1 1 0 0 0-1.2.3c-.9 1.2-2.2 1.9-3.7 1.9s-2.8-.7-3.7-1.9a1 1 0 0 0-1.2-.3L2.4 5.3a1 1 0 0 0-.6 1.2l1.5 4A1 1 0 0 0 4.2 11H6v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V11h1.8a1 1 0 0 0 .9-.5l1.5-4a1 1 0 0 0-.6-1.2z"/></svg>
                     </h3>
                     <p class="text-gray-600 mb-6">Conceptual designs for t-shirts and other products.</p>
                     <div class="grid grid-cols-2 gap-6">
@@ -733,10 +733,10 @@ Let's connect and create something impactful.
     <!-- ==== Botones Flotantes (FABs) ==== -->
     <div class="fab-container">
         <a href="https://www.linkedin.com/in/davidjesusguerrero/" target="_blank" rel="noopener noreferrer" class="fab-button bg-blue-700 hover:bg-blue-800" aria-label="My LinkedIn profile">
-            <i class="fab fa-linkedin-in fa-lg"></i>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
         </a>
         <a href="https://wa.me/527775579567" target="_blank" rel="noopener noreferrer" class="fab-button bg-green-500 hover:bg-green-600" aria-label="Contact via WhatsApp">
-            <i class="fab fa-whatsapp fa-lg"></i>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.21 5.1 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.9 9.88m8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
         </a>
     </div>
 
@@ -885,6 +885,52 @@ Let's connect and create something impactful.
             });
         });
 
+    </script>
+
+    <script>
+        // ==== Idioma: español por defecto; 10 toques en la foto de perfil cambian a inglés (y otros 10 regresan) ====
+        const ES_DICT = {"David Jesús Guerrero - Business Innovation & Marketing Specialist": "David Jesús Guerrero - Innovación en Negocios y Especialista en Marketing", "Content Cases": "Casos de contenido", "Projects": "Proyectos", "Websites": "Sitios web", "Other Designs": "Otros diseños", "Contact": "Contacto", "Business Innovation & Marketing Specialist": "Innovación en Negocios y Especialista en Marketing", "Hi, I'm": "Hola, soy", "I combine creativity and data. I design campaigns and digital experiences focused on results, connecting branding, UX/UI, and advanced analytics. I work with GA4, Tag Manager, Google Ads, and SEO to transform metrics into decisions that drive brands.": "Combino creatividad y datos. Diseño campañas y experiencias digitales enfocadas en resultados, conectando branding, UX/UI y analítica avanzada. Trabajo con GA4, Tag Manager, Google Ads y SEO para transformar métricas en decisiones que impulsan marcas.", "Contact Me": "Contáctame", "View Projects": "Ver proyectos", "Real content work from the products I have run: the problem, the text decision behind it, and how it was validated. Nothing here is inflated.": "Trabajo real de contenido en los productos que he operado: el problema, la decisión de texto detrás y cómo se validó. Nada aquí está inflado.", "Transactional Content & Onboarding: Linntae + EscalaPOS": "Contenido transaccional y onboarding: Linntae + EscalaPOS", "Problem.": "Problema.", "New users of a top-up and payments platform do not fail because of the product; they fail at the first screens and messages, when nobody explains what state their account is in or what to do next.": "Los usuarios nuevos de una plataforma de recargas y pagos no fallan por el producto; fallan en las primeras pantallas y mensajes, cuando nadie les explica en qué estado está su cuenta ni qué sigue.", "Text decision.": "Decisión de texto.", "I structured the Linntae welcome email in blocks with a clear job each: personalized greeting, main message, benefits, download instruction and an invitation to support. For the EscalaPOS sign-up flow, system states are explained in plain language before the user commits, for example:": "Estructuré el correo de bienvenida de Linntae en bloques, cada uno con una función clara: saludo personalizado, mensaje principal, beneficios, instrucción de descarga e invitación a soporte. En el registro de EscalaPOS, los estados del sistema se explican en lenguaje claro antes de que el usuario se comprometa, por ejemplo:", "Warning modals and account screens (balance, deposits, sales) follow the same rule: say what happened, what it means and what the user can do.": "Los modales de advertencia y las pantallas de cuenta (saldo, depósitos, ventas) siguen la misma regla: decir qué pasó, qué significa y qué puede hacer el usuario.", "Validation.": "Validación.", "Copy was iterated in Figma next to design, checking that text fits the interface instead of the other way around, and key actions are measured with GA4 and Google Tag Manager events.": "Los textos se iteraron en Figma junto al diseño, cuidando que el texto se ajuste a la interfaz y no al revés, y las acciones clave se miden con eventos de GA4 y Google Tag Manager.", "Linntae transactional email, structured by content blocks.": "Correo transaccional de Linntae, estructurado por bloques de contenido.", "Welcome email for new system users.": "Correo de bienvenida para usuarios nuevos del sistema.", "Landing Pages & Message Iteration: Linntae / Linnegocios": "Landing pages e iteración de mensajes: Linntae / Linnegocios", "All Google Ads traffic landed on one generic SaaS page, even though each Linnegocios distributor sells in its own area with its own offer. The message spoke to no one in particular, and spend went to clicks that did not convert.": "Todo el tráfico de Google Ads caía en una sola página SaaS genérica, aunque cada distribuidor de Linnegocios vende en su zona con su propia oferta. El mensaje no le hablaba a nadie en particular y el gasto se iba en clics que no convertían.", "I segmented the campaigns and built separate landing pages per distributor, with headline, value proposition and CTA written for that area's end user. On the Linntae side, the hero message was iterated in Figma across versions, with numbered how-it-works steps and an FAQ written from real user questions such as “¿Es seguro vender recargas con la app?” and “¿Gano comisiones?”": "Segmenté las campañas y construí landing pages separadas por distribuidor, con titular, propuesta de valor y CTA escritos para el usuario final de esa zona. Del lado de Linntae, el mensaje principal se iteró en Figma en varias versiones, con pasos numerados de cómo funciona y preguntas frecuentes escritas desde dudas reales de usuarios, como “¿Es seguro vender recargas con la app?” y “¿Gano comisiones?”", "Result.": "Resultado.", "Monthly Google Ads spend fell from $60,000–$80,000 MXN to $8,000–$14,000 MXN while keeping the operation running. The honest reading: it was not a bidding trick; the content finally matched the intent behind the click.": "El gasto mensual en Google Ads bajó de $60,000–$80,000 MXN a $8,000–$14,000 MXN manteniendo la operación. La lectura honesta: no fue un truco de pujas; el contenido por fin coincidió con la intención detrás del clic.", "Linnegocios landing page, message adapted per distributor.": "Landing de Linnegocios, mensaje adaptado por distribuidor.", "Linntae landing page, iterated hero and FAQ content.": "Landing de Linntae, mensaje principal y preguntas frecuentes iterados.", "Four Brands, Four Voices": "Cuatro marcas, cuatro voces", "Context.": "Contexto.", "As Digital Marketing Coordinator at Líderes en Innovación (2022–2026) I ran content strategy for several brands at once: Linntae, Linnegocios, Móvil Conecta and EscalaPOS, each with a different audience, tone and goal.": "Como Coordinador de Marketing Digital en Líderes en Innovación (2022–2026) llevé la estrategia de contenido de varias marcas a la vez: Linntae, Linnegocios, Móvil Conecta y EscalaPOS, cada una con audiencia, tono y objetivo distintos.", "For each brand I defined what is said, how it is said and where: landings, ads, web content and product messages, prototyping in Figma alongside design so voice stays consistent across products without losing clarity.": "Para cada marca definí qué se dice, cómo se dice y dónde: landings, anuncios, contenido web y mensajes de producto, prototipando en Figma junto al diseño para que la voz sea consistente entre productos sin perder claridad.", "I implemented event measurement with Google Tag Manager and GA4 (dataLayer, click and conversion events) to know which texts and CTAs drive real action and which only take up space, feeding Power BI dashboards. Content decisions are defended with numbers, not opinions.": "Implementé la medición de eventos con Google Tag Manager y GA4 (dataLayer, eventos de clic y conversión) para saber qué textos y CTA generan acción real y cuáles solo ocupan espacio, alimentando tableros en Power BI. Las decisiones de contenido se defienden con números, no con opiniones.", "Straightforward note: my experience is in conversion content and system messages for digital products, measured with data. I do not have banking experience or legal-review work yet; that is the part I am transferring this base into.": "Nota directa: mi experiencia es en contenido de conversión y mensajes de sistema para productos digitales, medidos con datos. Todavía no tengo experiencia bancaria ni de revisión legal; esa es la parte hacia la que estoy transfiriendo esta base.", "My Projects": "Mis proyectos", "Here are some of the projects I've worked on, from ads to prototypes.": "Estos son algunos de los proyectos en los que he trabajado, de anuncios a prototipos.", "Banners and display ads designed for Linntae's Google campaigns.": "Banners y anuncios display diseñados para las campañas de Google de Linntae.", "Creatives for the Google Display Network, following Móvil Conecta's brand identity.": "Creatividades para la Red de Display de Google, siguiendo la identidad de Móvil Conecta.", "Examples of display ads for Linnegocios, focused on lead generation.": "Ejemplos de anuncios display para Linnegocios, enfocados en generación de leads.", "Ads in Context: Mobile View": "Anuncios en contexto: vista móvil", "This is how some of the ads appear in a mobile environment, such as news sites or blogs.": "Así se ven algunos anuncios en entorno móvil, como sitios de noticias o blogs.", "Ad for Linntae": "Anuncio para Linntae", "Ad for Linnegocios": "Anuncio para Linnegocios", "Ad for Móvil Conecta": "Anuncio para Móvil Conecta", "Advertising Design: Facebook Ads": "Diseño publicitario: anuncios de Facebook", "Creatives for Meta campaigns (Facebook & Instagram) focused on engagement and conversion.": "Creatividades para campañas de Meta (Facebook e Instagram) enfocadas en interacción y conversión.", "UX/UI and Prototyping in Figma": "UX/UI y prototipado en Figma", "Interface design for landing pages and mobile apps, focused on user experience.": "Diseño de interfaces para landing pages y apps móviles, enfocado en la experiencia de usuario.", "Websites and Landing Pages": "Sitios web y landing pages", "Design and layout of responsive websites. This is how I present the desktop vs mobile comparison.": "Diseño y maquetación de sitios responsivos. Así presento la comparación escritorio vs. móvil.", "Project: Linnegocios POS Landing Page": "Proyecto: landing POS de Linnegocios", "Project: Linntae Landing page": "Proyecto: landing de Linntae", "Photoshop Editing": "Edición en Photoshop", "Logo creation, photo editing, and digital manipulation.": "Creación de logos, edición fotográfica y manipulación digital.", "Case Study: Branding": "Caso de estudio: branding", "Comprehensive brand identity development, from the logo to Google Play Store presence and card design.": "Desarrollo integral de identidad de marca, del logo a la presencia en Google Play y el diseño de tarjetas.", "Logo and Color Palette": "Logo y paleta de colores", "Definition of visual identity.": "Definición de la identidad visual.", "Design for Google Play": "Diseño para Google Play", "Screenshots and graphic assets for the store.": "Capturas y recursos gráficos para la tienda.", "Landing Page and Cards": "Landing y tarjetas", "Landing page design and Google Play cards.": "Diseño de landing y tarjetas de Google Play.", "Content management and feed design. Hover over the phones to see the full feed.": "Gestión de contenido y diseño de feed. Pasa el cursor sobre los teléfonos para ver el feed completo.", "Exploration in other areas such as merchandise design.": "Exploración en otras áreas, como diseño de mercancía.", "Merchandise Design": "Diseño de mercancía", "Conceptual designs for t-shirts and other products.": "Diseños conceptuales para playeras y otros productos.", "Let's Work Together!": "¡Trabajemos juntos!", "Available to collaborate on design, web development, and digital analytics projects. Let's connect and create something impactful.": "Disponible para colaborar en proyectos de diseño, desarrollo web y analítica digital. Conectemos y creemos algo con impacto.", "Designed and developed by David Jesús Guerrero © 2025": "Diseñado y desarrollado por David Jesús Guerrero © 2025", "My LinkedIn profile": "Mi perfil de LinkedIn", "Contact via WhatsApp": "Contacto por WhatsApp"};
+        let langEs = true;
+        const origText = new WeakMap();
+        function applyLang(es) {
+            document.documentElement.lang = es ? 'es' : 'en';
+            const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+            const nodes = [];
+            while (walker.nextNode()) nodes.push(walker.currentNode);
+            nodes.forEach(n => {
+                if (!origText.has(n)) origText.set(n, n.nodeValue);
+                const raw = origText.get(n);
+                const key = raw.replace(/\s+/g, ' ').trim();
+                if (es && ES_DICT[key]) {
+                    const lead = raw.match(/^\s*/)[0], trail = raw.match(/\s*$/)[0];
+                    n.nodeValue = lead + ES_DICT[key] + trail;
+                } else {
+                    n.nodeValue = raw;
+                }
+            });
+            document.querySelectorAll('[aria-label]').forEach(el => {
+                if (!el.dataset.origLabel) el.dataset.origLabel = el.getAttribute('aria-label');
+                const o = el.dataset.origLabel;
+                el.setAttribute('aria-label', es && ES_DICT[o] ? ES_DICT[o] : o);
+            });
+            const tKey = 'David Jesús Guerrero - Business Innovation & Marketing Specialist';
+            document.title = es ? ES_DICT[tKey] : tKey;
+        }
+        applyLang(true);
+        let taps = 0, tapTimer = null;
+        const photo = document.getElementById('profile-photo');
+        if (photo) {
+            photo.addEventListener('click', () => {
+                taps++;
+                clearTimeout(tapTimer);
+                tapTimer = setTimeout(() => { taps = 0; }, 3000);
+                if (taps >= 10) {
+                    taps = 0;
+                    langEs = !langEs;
+                    applyLang(langEs);
+                }
+            });
+        }
     </script>
 </body>
 </html>
