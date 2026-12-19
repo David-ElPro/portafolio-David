@@ -920,10 +920,10 @@ Let's connect and create something impactful.
         let taps = 0, tapTimer = null;
         const photo = document.getElementById('profile-photo');
         if (photo) {
-            photo.addEventListener('click', () => {
+            photo.addEventListener('pointerdown', () => {
                 taps++;
                 clearTimeout(tapTimer);
-                tapTimer = setTimeout(() => { taps = 0; }, 3000);
+                tapTimer = setTimeout(() => { taps = 0; }, 8000);
                 if (taps >= 10) {
                     taps = 0;
                     langEs = !langEs;
