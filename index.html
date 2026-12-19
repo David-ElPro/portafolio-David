@@ -176,6 +176,7 @@
                 </div>
                 
                 <!-- Menú Desktop --><div class="hidden md:flex md:items-center md:space-x-8">
+                    <a href="#casos" class="text-gray-600 hover:text-blue-600 transition-colors duration-200 nav-link">Content Cases</a>
                     <a href="#proyectos" class="text-gray-600 hover:text-blue-600 transition-colors duration-200 nav-link">Projects</a>
                     <a href="#web" class="text-gray-600 hover:text-blue-600 transition-colors duration-200 nav-link">Websites</a>
                     <a href="#branding" class="text-gray-600 hover:text-blue-600 transition-colors duration-200 nav-link">Branding</a>
@@ -193,6 +194,7 @@
         </div>
 
         <!-- Menú Móvil (Oculto por defecto) --><div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <a href="#casos" class="block px-4 py-3 text-base text-gray-600 hover:bg-gray-100 hover:text-blue-600 nav-link">Content Cases</a>
             <a href="#proyectos" class="block px-4 py-3 text-base text-gray-600 hover:bg-gray-100 hover:text-blue-600 nav-link">Projects</a>
             <a href="#web" class="block px-4 py-3 text-base text-gray-600 hover:bg-gray-100 hover:text-blue-600 nav-link">Websites</a>
             <a href="#branding" class="block px-4 py-3 text-base text-gray-600 hover:bg-gray-100 hover:text-blue-600 nav-link">Branding</a>
@@ -230,6 +232,90 @@
         </div>
         </div>
     </header>
+
+
+    <!-- ==== Sección: Casos de Contenido ==== --><section id="casos" class="py-20 bg-slate-50 section-observe">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <span class="text-indigo-600 font-semibold uppercase tracking-wider">Content Design · UX Writing</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-indigo-600 mb-4 mt-2">Content Cases</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Real content work from the products I have run: the problem, the text decision behind it, and how it was validated. Nothing here is inflated.
+                </p>
+            </div>
+
+            <!-- Caso A: Contenido transaccional y onboarding --><article class="bg-white rounded-2xl shadow-xl border border-gray-200 p-6 md:p-10 mb-12 fade-in-up">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">Transactional Content &amp; Onboarding: Linntae + EscalaPOS</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                    <div class="space-y-4 text-gray-700 leading-relaxed">
+                        <p><strong class="text-gray-900">Problem.</strong> New users of a top-up and payments platform do not fail because of the product; they fail at the first screens and messages, when nobody explains what state their account is in or what to do next.</p>
+                        <p><strong class="text-gray-900">Text decision.</strong> I structured the Linntae welcome email in blocks with a clear job each: personalized greeting, main message, benefits, download instruction and an invitation to support. For the EscalaPOS sign-up flow, system states are explained in plain language before the user commits, for example: <em>&ldquo;Llegaste con una configuración precargada desde la landing. Puedes ajustarla aquí antes de crear la cuenta.&rdquo;</em> Warning modals and account screens (balance, deposits, sales) follow the same rule: say what happened, what it means and what the user can do.</p>
+                        <p><strong class="text-gray-900">Validation.</strong> Copy was iterated in Figma next to design, checking that text fits the interface instead of the other way around, and key actions are measured with GA4 and Google Tag Manager events.</p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-6">
+                        <div class="w-full sm:w-1/2">
+                            <img src="MEDIA/mailtae.png" alt="Linntae transactional email" class="w-full rounded-lg shadow-xl border border-gray-200 modal-trigger">
+                            <p class="text-sm text-gray-500 mt-2 text-center">Linntae transactional email, structured by content blocks.</p>
+                        </div>
+                        <div class="w-full sm:w-1/2">
+                            <img src="MEDIA/maillinnegocios.png" alt="Linnegocios welcome email" class="w-full rounded-lg shadow-xl border border-gray-200 modal-trigger">
+                            <p class="text-sm text-gray-500 mt-2 text-center">Welcome email for new system users.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Caso B: Landings e iteración de mensaje --><article class="bg-white rounded-2xl shadow-xl border border-gray-200 p-6 md:p-10 mb-12 fade-in-up">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">Landing Pages &amp; Message Iteration: Linntae / Linnegocios</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                    <div class="space-y-4 text-gray-700 leading-relaxed">
+                        <p><strong class="text-gray-900">Problem.</strong> All Google Ads traffic landed on one generic SaaS page, even though each Linnegocios distributor sells in its own area with its own offer. The message spoke to no one in particular, and spend went to clicks that did not convert.</p>
+                        <p><strong class="text-gray-900">Text decision.</strong> I segmented the campaigns and built separate landing pages per distributor, with headline, value proposition and CTA written for that area's end user. On the Linntae side, the hero message was iterated in Figma across versions, with numbered how-it-works steps and an FAQ written from real user questions such as &ldquo;¿Es seguro vender recargas con la app?&rdquo; and &ldquo;¿Gano comisiones?&rdquo;</p>
+                        <p><strong class="text-gray-900">Result.</strong> Monthly Google Ads spend fell from $60,000&ndash;$80,000 MXN to $8,000&ndash;$14,000 MXN while keeping the operation running. The honest reading: it was not a bidding trick; the content finally matched the intent behind the click.</p>
+                    </div>
+                    <div class="space-y-6">
+                        <div>
+                            <img src="MEDIA/image 3.png" alt="Linnegocios POS landing page" class="w-full rounded-lg shadow-xl border border-gray-200 modal-trigger">
+                            <p class="text-sm text-gray-500 mt-2 text-center">Linnegocios landing page, message adapted per distributor.</p>
+                        </div>
+                        <div>
+                            <img src="MEDIA/image 1.png" alt="Linntae landing page" class="w-full rounded-lg shadow-xl border border-gray-200 modal-trigger">
+                            <p class="text-sm text-gray-500 mt-2 text-center">Linntae landing page, iterated hero and FAQ content.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Caso C: Cuatro marcas, cuatro voces --><article class="bg-white rounded-2xl shadow-xl border border-gray-200 p-6 md:p-10 mb-12 fade-in-up">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">Four Brands, Four Voices</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                    <div class="space-y-4 text-gray-700 leading-relaxed">
+                        <p><strong class="text-gray-900">Context.</strong> As Digital Marketing Coordinator at Líderes en Innovación (2022&ndash;2026) I ran content strategy for several brands at once: Linntae, Linnegocios, Móvil Conecta and EscalaPOS, each with a different audience, tone and goal.</p>
+                        <p><strong class="text-gray-900">Text decision.</strong> For each brand I defined what is said, how it is said and where: landings, ads, web content and product messages, prototyping in Figma alongside design so voice stays consistent across products without losing clarity.</p>
+                        <p><strong class="text-gray-900">Validation.</strong> I implemented event measurement with Google Tag Manager and GA4 (dataLayer, click and conversion events) to know which texts and CTAs drive real action and which only take up space, feeding Power BI dashboards. Content decisions are defended with numbers, not opinions.</p>
+                    </div>
+                    <div class="grid grid-cols-3 gap-4">
+                        <div>
+                            <img src="MEDIA/igtae.jpg" alt="Linntae content feed" class="w-full rounded-lg shadow-lg border border-gray-200 modal-trigger">
+                            <p class="text-sm text-gray-500 mt-2 text-center">Linntae</p>
+                        </div>
+                        <div>
+                            <img src="MEDIA/igmovil.jpg" alt="Móvil Conecta content feed" class="w-full rounded-lg shadow-lg border border-gray-200 modal-trigger">
+                            <p class="text-sm text-gray-500 mt-2 text-center">Móvil Conecta</p>
+                        </div>
+                        <div>
+                            <img src="MEDIA/ignegocios.jpg" alt="Linnegocios content feed" class="w-full rounded-lg shadow-lg border border-gray-200 modal-trigger">
+                            <p class="text-sm text-gray-500 mt-2 text-center">Linnegocios</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <p class="text-gray-600 max-w-3xl mx-auto text-center fade-in-up">
+                Straightforward note: my experience is in conversion content and system messages for digital products, measured with data. I do not have banking experience or legal-review work yet; that is the part I am transferring this base into.
+            </p>
+        </div>
+    </section>
 
     <!-- ==== Sección de Proyectos Principales ==== --><main id="proyectos" class="py-20 bg-white">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -403,12 +489,6 @@
                         <div class="carousel-item flex-shrink-0 w-full md:w-2/3 bg-gray-100 rounded-lg shadow-lg overflow-hidden aspect-video transition-transform duration-300 hover:-translate-y-1">
                             <iframe class="w-full h-full" src="https://embed.figma.com/proto/FUQScBQDlHavGyBDymr19p/Landing-prototypes?node-id=76-4560&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=76%3A4560&embed-host=share"  allowfullscreen></iframe>
                         </div>
-                        <div class="carousel-item flex-shrink-0 w-72 md:w-80 bg-gray-100 rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:-translate-y-1">
-                            <img src="https://placehold.co/320x540/f3f4f6/1f2937?text=App+Screen+2" alt="Another App Screen" class="w-full h-full object-cover modal-trigger">
-                        </div>
-                        <div class="carousel-item flex-shrink-0 w-full md:w-2/3 bg-gray-100 rounded-lg shadow-lg overflow-hidden aspect-video transition-transform duration-300 hover:-translate-y-1">
-                            <iframe class="w-full h-full" src="https://embed.figma.com/proto/FUQScBQDlHavGyBDymr19p/Landing-prototypes?node-id=76-4560&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=76%3A4560&embed-host=share"  allowfullscreen></iframe>
-                        </div>
                     </div>
                     <!-- Controles del Carrusel --><button id="figma-prev" class="absolute top-1/2 left-0 -translate-y-1/2 bg-white/70 p-2 rounded-full shadow-md hover:bg-white transition-all text-gray-800 disabled:opacity-50 disabled:cursor-not-allowed ml-2">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
@@ -491,6 +571,7 @@
                     </div>
                 </div>
             </div>
+            </div><!-- /Carrusel: Google Ads -->
 
         </div>
     </main>
@@ -591,28 +672,11 @@
             <div class="text-center mb-16 fade-in-up">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-amber-600 mb-4">Other Designs</h2>
                 <p class="text-lg text-gray-600 max-w-2xl mx-auto">
-                    Exploration in other areas such as email marketing and merchandise.
+                    Exploration in other areas such as merchandise design.
                 </p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                
-                <!-- Email Templates --><div class="fade-in-up">
-                    <h3 class="text-2xl font-bold text-gray-900 mb-2 flex items-center">
-                        Email Templates
-                        <i class="fas fa-envelope-open-text text-red-500 ml-2"></i>
-                    </h3>
-                    <p class="text-gray-600 mb-6">Design of transactional emails (welcome and reactivation) for system users.</p>
-                    <div class="flex flex-col sm:flex-row gap-6">
-                        <div class="w-full sm:w-1/2 transition-transform duration-300 hover:scale-105">
-                            <img src="MEDIA/maillinnegocios.png" alt="Welcome Email" class="w-full rounded-lg shadow-xl border border-gray-200 modal-trigger">
-                        </div>
-                        <div class="w-full sm:w-1/2 transition-transform duration-300 hover:scale-105">
-                            <img src="MEDIA/mailtae.png" alt="Reactivation Email" class="w-full rounded-lg shadow-xl border border-gray-200 modal-trigger">
-                        </div>
-                    </div>
-                </div>
-
+            <div class="grid grid-cols-1 gap-12 max-w-2xl mx-auto">
                 <!-- Mercancía (Playeras) --><div class="fade-in-up">
                     <h3 class="text-2xl font-bold text-gray-900 mb-2 flex items-center">
                         Merchandise Design
